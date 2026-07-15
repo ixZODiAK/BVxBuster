@@ -51,7 +51,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/bvxbuster.git
+git clone https://github.com/ixZODiAK/BVxBuster.git
 cd bvxbuster
 
 # Run setup script
