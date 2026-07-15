@@ -45,6 +45,29 @@
 | CORS Misconfiguration | Medium | Auto-detected |
 | Missing Security Headers | Low | 7+ headers |
 
+## 📸 Screenshots
+
+<img width="1900" height="306" alt="Image" src="https://github.com/user-attachments/assets/00d661a2-0317-4000-a55a-fad7b0871286" />
+
+<img width="940" height="195" alt="Image" src="https://github.com/user-attachments/assets/2f5b6278-cca6-43c3-affe-7b1a4a7d4e81" />
+
+<img width="1003" height="137" alt="Image" src="https://github.com/user-attachments/assets/de06962d-fc6f-4d05-811c-62224d8e767d" />
+
+<img width="903" height="78" alt="Image" src="https://github.com/user-attachments/assets/f8948a91-c3b6-433f-bf1b-b72d00578fab" />
+
+<img width="1908" height="591" alt="Image" src="https://github.com/user-attachments/assets/6faf2274-158f-4419-bda3-5b4e1bdff03d" />
+
+<img width="918" height="376" alt="Image" src="https://github.com/user-attachments/assets/012f18c8-c999-4f22-bfee-a9c80927db81" />
+
+<img width="522" height="146" alt="Image" src="https://github.com/user-attachments/assets/b1c190bd-3ff9-4aaf-99aa-43ab87f2f70e" />
+
+<img width="1594" height="615" alt="Image" src="https://github.com/user-attachments/assets/da2ecf73-b03a-47de-b54b-8e71b341a3e5" />
+
+<img width="1252" height="616" alt="Image" src="https://github.com/user-attachments/assets/bf09db1b-e395-40bc-8cf5-93faab8c9090" />
+
+<img width="1661" height="881" alt="Image" src="https://github.com/user-attachments/assets/fd62b8ff-426e-4e2e-801f-fbf66f52ce56" />
+
+
 ## 🛠️ Installation
 
 ### Quick Install (Recommended)
