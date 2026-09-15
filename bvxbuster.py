@@ -165,7 +165,6 @@ def banner():
     {Fore.CYAN}Created By : {Fore.YELLOW}{Fore.RED}ZODiAK{Fore.YELLOW}
     {Fore.RED}Follow Me : {Fore.YELLOW}{Fore.CYAN}https://e4h-portfolio.kesug.com{Fore.YELLOW}
     {Fore.CYAN}BVxBuster Top Scannig Tool ..{Fore.YELLOW}
-    {Fore.RED}If You want to edit on this tool , noproblem but Tell me After Ending from your edite , Thanks :){Fore.YELLOW}
 {Style.RESET_ALL}""")
 
 
